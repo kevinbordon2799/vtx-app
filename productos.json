@@ -7,7 +7,7 @@
   {
     "id": 1880,
     "productName": "Protector de tensión/voltaje (Besta)",
-    "price": 19900
+    "price": 23000
   },
   {
     "id": 1870,
@@ -487,17 +487,17 @@
   {
     "id": 13,
     "productName": "Cable canal 14x7",
-    "price": 2000
+    "price": 2300
   },
   {
     "id": 14,
     "productName": "Cable canal 18x21",
-    "price": 3800
+    "price": 4400
   },
   {
     "id": 15,
     "productName": "Cable canal 20x10",
-    "price": 2500
+    "price": 2800
   },
   {
     "id": 16,
@@ -1097,7 +1097,7 @@
   {
     "id": 141,
     "productName": "Pilas AA | AAA (Energizer)",
-    "price": 1350
+    "price": 1500
   },
   {
     "id": 142,
