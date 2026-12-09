@@ -117,32 +117,32 @@
   {
     "id": 1660,
     "productName":"Térmica tripolar 10 A / 16 A / 20 A / 25 A / 32 A (CHINT)",
-    "price": 18000
+    "price": 20000
   },
   {
     "id": 1650,
     "productName": "Térmica bipolar 50A (CHINT)",
-    "price": 14900
+    "price": 15800
   },
   {
     "id": 1640,
     "productName": "Térmica unipolar 40A (CHINT)",
-    "price": 7200
+    "price": 7500
   },
   {
     "id": 1630,
     "productName": "Térmica unipolar 16 A / 20 A / 25 A / 32 A (CHINT)",
-    "price": 6700
+    "price": 7000
   },
   {
     "id": 1620,
     "productName": "Térmica bipolar 40A (CHINT)",
-    "price": 12900
+    "price": 14500
   },
   {
     "id": 1610,
     "productName": "Térmica bipolar 10 A / 16 A / 20 A / 25 A / 32 A (CHINT)",
-    "price": 11900
+    "price": 12800
   },
   {
     "id": 1600,
