@@ -412,7 +412,7 @@
   {
     "id": 1050,
     "productName": "Adaptador doble",
-    "price": 2900
+    "price": 3000
   },
   {
     "id": 1040,
@@ -1492,12 +1492,12 @@
   {
     "id": 224,
     "productName": "Capacitores (1,5uf) 450v (C. Alterna)",
-    "price": 3800
+    "price": 3900
   },
   {
     "id": 225,
     "productName": "Capacitores (2,5uf) 450v (C. Alterna)",
-    "price": 4100
+    "price": 4200
   },
   {
     "id": 226,
